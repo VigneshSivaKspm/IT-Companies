@@ -1,0 +1,65 @@
+.font-display {
+  font-family: 'Sora', system-ui, sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.font-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Fluid Typography Scale */
+.text-hero-display {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: clamp(2.65rem, 6.2vw, 6.25rem); /* ~42px mobile -> ~100px desktop */
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+.text-section-heading {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: clamp(1.875rem, 3.8vw, 3.75rem); /* 30px -> 60px */
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.text-feature-heading {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: clamp(1.5rem, 2.3vw, 2.375rem); /* 24px -> 38px */
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.text-supporting-heading {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: clamp(1.125rem, 1.6vw, 1.625rem); /* 18px -> 26px */
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.text-body-lead {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(0.95rem, 1.15vw, 1.125rem); /* 15.2px -> 18px */
+  line-height: 1.68;
+}
+
+.text-stat-value {
+  font-family: 'Sora', system-ui, sans-serif;
+  font-size: clamp(2.25rem, 4.6vw, 4.75rem); /* 36px -> 76px */
+  line-height: 1;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.text-tech-label {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: clamp(0.72rem, 0.8vw, 0.8125rem); /* ~11.5px -> 13px */
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}

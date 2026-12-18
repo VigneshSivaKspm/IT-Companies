@@ -1,0 +1,175 @@
+export const TECHNOLOGY_CATEGORIES = [
+  {
+    id: 'frontend',
+    label: 'Frontend Development',
+    shortLabel: 'Frontend',
+    purpose:
+      'Building fast, accessible, component-driven user interfaces with predictable state and responsive precision.',
+    scenarios: [
+      'Interactive corporate websites & marketing platforms',
+      'Complex enterprise web dashboards & internal tools',
+      'Design-system-backed product interfaces',
+    ],
+    relationships: 'Connects User Experience Layer → Application Services via REST / GraphQL contracts.',
+    technologies: [
+      { name: 'React', role: 'Component UI architecture' },
+      { name: 'Next.js', role: 'Full-stack React framework' },
+      { name: 'JavaScript', role: 'ES6+ web application logic' },
+      { name: 'TypeScript', role: 'Type-safe application contracts' },
+      { name: 'HTML5', role: 'Semantic accessible markup' },
+      { name: 'CSS3', role: 'Layout, motion & visual styling' },
+      { name: 'Tailwind CSS', role: 'Utility-first design tokens' },
+      { name: 'Vite', role: 'Modern build & dev tooling' },
+    ],
+  },
+  {
+    id: 'mobile',
+    label: 'Mobile Development',
+    shortLabel: 'Mobile',
+    purpose:
+      'Delivering native-feeling iOS and Android product concepts tailored to touch ergonomics and offline-resilient workflows.',
+    scenarios: [
+      'Customer booking, retail, and service companion apps',
+      'Field workforce & logistics dispatch applications',
+      'Cross-platform MVP launches for startups',
+    ],
+    relationships: 'Shares domain models with Web Clients and syncs through the Integration Layer.',
+    technologies: [
+      { name: 'React Native', role: 'Cross-platform mobile apps' },
+      { name: 'Flutter', role: 'Multi-platform compiled UI' },
+      { name: 'Kotlin', role: 'Modern Android engineering' },
+      { name: 'Swift', role: 'Native iOS development' },
+      { name: 'Expo', role: 'Streamlined React Native workflow' },
+    ],
+  },
+  {
+    id: 'backend',
+    label: 'Backend Engineering',
+    shortLabel: 'Backend',
+    purpose:
+      'Structuring business rules, data validation, API orchestration, and background workflows behind reliable digital products.',
+    scenarios: [
+      'Custom ERP, CRM, and billing service backends',
+      'High-throughput API gateways & microservice boundaries',
+      'Automated reporting & notification pipelines',
+    ],
+    relationships: 'Implements Application Services & bridges Integration Layer to the Data Layer.',
+    technologies: [
+      { name: 'Node.js', role: 'Event-driven JS runtime' },
+      { name: 'Express.js', role: 'Lightweight HTTP API layer' },
+      { name: 'Python', role: 'Versatile backend & AI services' },
+      { name: 'Django', role: 'Batteries-included web framework' },
+      { name: 'FastAPI', role: 'High-speed typed Python APIs' },
+      { name: 'Java', role: 'Enterprise-grade platform core' },
+      { name: 'Spring Boot', role: 'Modular enterprise services' },
+    ],
+  },
+  {
+    id: 'database',
+    label: 'Database Technologies',
+    shortLabel: 'Databases',
+    purpose:
+      'Organising structured records, flexible documents, and low-latency caches based on consistency and query needs.',
+    scenarios: [
+      'Relational ledgers, inventory & order records',
+      'Document stores for catalogues and content schemas',
+      'In-memory caching for responsive dashboards',
+    ],
+    relationships: 'Forms the persistent Data Layer governed by schema design and backup policies.',
+    technologies: [
+      { name: 'PostgreSQL', role: 'Relational SQL integrity' },
+      { name: 'MySQL', role: 'Structured web data storage' },
+      { name: 'MongoDB', role: 'Flexible document store' },
+      { name: 'Redis', role: 'In-memory cache & queues' },
+      { name: 'SQLite', role: 'Embedded lightweight storage' },
+      { name: 'Firestore', role: 'Managed document sync concept' },
+    ],
+  },
+  {
+    id: 'ai-data',
+    label: 'Artificial Intelligence and Data',
+    shortLabel: 'AI & Data',
+    purpose:
+      'Designing human-supervised intelligence workflows for document extraction, search, classification, and decision support.',
+    scenarios: [
+      'Internal knowledge retrieval over approved handbooks',
+      'Invoice & form field extraction with human review',
+      'Support ticket triage and predictive trend exploration',
+    ],
+    relationships: 'Operates as specialised Application Services with explicit human verification stages.',
+    technologies: [
+      { name: 'Python', role: 'Data & ML ecosystem core' },
+      { name: 'PyTorch', role: 'Deep learning research & models' },
+      { name: 'TensorFlow', role: 'Production ML pipelines' },
+      { name: 'Scikit-learn', role: 'Classical statistical modelling' },
+      { name: 'OpenCV', role: 'Computer vision processing' },
+      { name: 'Natural language processing', role: 'Text understanding concepts' },
+      { name: 'Large language model integration concepts', role: 'Prompted workflow orchestration' },
+      { name: 'Retrieval-augmented generation concepts', role: 'Grounded document search' },
+    ],
+  },
+  {
+    id: 'cloud',
+    label: 'Cloud and Infrastructure',
+    shortLabel: 'Cloud & DevOps',
+    purpose:
+      'Planning reproducible environments, containerised deployments, edge caching, and operational observability.',
+    scenarios: [
+      'Global edge delivery for static & frontend apps',
+      'Containerised multi-environment enterprise rollouts',
+      'Automated CI/CD release verification workflows',
+    ],
+    relationships: 'Underpins all application layers through the Infrastructure Layer.',
+    technologies: [
+      { name: 'AWS', role: 'Cloud compute & storage services' },
+      { name: 'Microsoft Azure', role: 'Enterprise cloud platform' },
+      { name: 'Google Cloud', role: 'Managed cloud & data platform' },
+      { name: 'Docker', role: 'Reproducible app containers' },
+      { name: 'Kubernetes', role: 'Container orchestration' },
+      { name: 'Vercel', role: 'Frontend edge deployment' },
+      { name: 'Cloudflare', role: 'Edge security & CDN routing' },
+    ],
+  },
+  {
+    id: 'design-collab',
+    label: 'Design and Collaboration',
+    shortLabel: 'Design & Collab',
+    purpose:
+      'Aligning product designers, engineers, and business stakeholders from early wireframes through versioned code review.',
+    scenarios: [
+      'Component-based Figma design systems',
+      'Pull-request code review & branching workflows',
+      'API contract inspection & issue tracking',
+    ],
+    relationships: 'Connects discovery and design artifacts directly into engineering delivery.',
+    technologies: [
+      { name: 'Figma', role: 'UI/UX design & prototyping' },
+      { name: 'Git', role: 'Distributed version control' },
+      { name: 'GitHub', role: 'Code collaboration & workflows' },
+      { name: 'GitLab', role: 'Integrated DevOps repositories' },
+      { name: 'Jira', role: 'Sprint & backlog planning' },
+      { name: 'Postman', role: 'API contract verification' },
+    ],
+  },
+  {
+    id: 'testing',
+    label: 'Testing and Quality',
+    shortLabel: 'Quality & Testing',
+    purpose:
+      'Verifying functional correctness, cross-browser responsiveness, accessibility, and frontend performance before release.',
+    scenarios: [
+      'Unit & component regression test suites',
+      'End-to-end user journey browser verification',
+      'Accessibility & performance auditing',
+    ],
+    relationships: 'Acts as a cross-cutting quality gate across UI, API, and deployment stages.',
+    technologies: [
+      { name: 'Vitest', role: 'Fast unit test runner' },
+      { name: 'Jest', role: 'JavaScript testing framework' },
+      { name: 'Playwright', role: 'Cross-browser E2E testing' },
+      { name: 'Cypress', role: 'Interactive UI verification' },
+      { name: 'Testing Library', role: 'User-centric DOM tests' },
+      { name: 'Lighthouse', role: 'Performance & accessibility checks' },
+    ],
+  },
+];

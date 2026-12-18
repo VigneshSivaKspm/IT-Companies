@@ -1,0 +1,84 @@
+:root {
+  /* Complete Technology Colour System */
+  --color-midnight-nexus: #080d1c;
+  --color-deep-navy: #10182b;
+  --color-digital-slate: #19243b;
+  --color-electric-indigo: #6366f1;
+  --color-accessible-indigo: #4338ca;
+  --color-quantum-violet: #a78bfa;
+  --color-signal-cyan: #22d3ee;
+  --color-digital-white: #f7f8fc;
+  --color-pure-white: #ffffff;
+  --color-soft-lavender: #eef0ff;
+  --color-interface-border: #dce2ef;
+  --color-graphite-text: #111827;
+  --color-muted-slate: #526079;
+  --color-silver-blue: #b7c3d9;
+  --color-success-green: #34d399;
+  --color-deep-black: #050812;
+
+  /* Signature Technology Gradient (separate from developer credit gradient) */
+  --tech-gradient: linear-gradient(135deg, #6366f1 0%, #8b5cf6 55%, #22d3ee 100%);
+
+  /* Mandatory Legendary One Developer Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066e6 0%,
+    #22c8f4 28%,
+    #65d6b1 55%,
+    #91d66a 78%,
+    #c9ee48 100%
+  );
+
+  /* Layout & Spacing */
+  --container-max: 1536px;
+  --content-max: 1344px;
+  --radius-btn: 10px;
+  --radius-btn-lg: 12px;
+  --radius-tech: 8px;
+  --radius-surface: 18px;
+  --radius-mockup: 20px;
+  --radius-feature: 24px;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-midnight-nexus);
+  color: var(--color-graphite-text);
+  overflow-x: clip;
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  background: var(--color-accessible-indigo);
+  color: var(--color-pure-white);
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 2px solid var(--color-signal-cyan);
+  outline-offset: 2px;
+}
+
+/* Accessible focus rings */
+:focus-visible {
+  outline: 2px solid var(--color-electric-indigo);
+  outline-offset: 2px;
+}

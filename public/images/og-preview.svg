@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D1C"/>
+      <stop offset="100%" stop-color="#10182B"/>
+    </linearGradient>
+    <linearGradient id="og-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="55%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-bg)"/>
+  <g stroke="#6366F1" stroke-opacity="0.12" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="630"/><line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="360" y1="0" x2="360" y2="630"/><line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/><line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="840" y1="0" x2="840" y2="630"/><line x1="960" y1="0" x2="960" y2="630"/>
+    <line x1="1080" y1="0" x2="1080" y2="630"/>
+    <line x1="0" y1="126" x2="1200" y2="126"/><line x1="0" y1="252" x2="1200" y2="252"/>
+    <line x1="0" y1="378" x2="1200" y2="378"/><line x1="0" y1="504" x2="1200" y2="504"/>
+  </g>
+  <path d="M 100 470 L 380 280 L 660 360 L 940 160 L 1110 210" fill="none" stroke="url(#og-accent)" stroke-width="3"/>
+  <circle cx="380" cy="280" r="9" fill="#6366F1"/>
+  <circle cx="660" cy="360" r="9" fill="#A78BFA"/>
+  <circle cx="940" cy="160" r="9" fill="#22D3EE"/>
+  <rect x="88" y="130" width="540" height="290" rx="22" fill="#0B1224" fill-opacity="0.92" stroke="#6366F1" stroke-opacity="0.4"/>
+  <text x="128" y="192" fill="#22D3EE" font-family="monospace" font-size="18" letter-spacing="2">SOFTWARE ENGINEERING × DIGITAL INNOVATION</text>
+  <text x="128" y="268" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="52">LEO Technologies</text>
+  <text x="128" y="320" fill="#B7C3D9" font-family="sans-serif" font-size="24">Engineering Tomorrow. Empowering Today.</text>
+  <rect x="128" y="356" width="220" height="10" rx="5" fill="url(#og-accent)"/>
+</svg>

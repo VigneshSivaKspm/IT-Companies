@@ -1,0 +1,58 @@
+/* Technical Grids & Digital Interface Surfaces */
+.bg-tech-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-tech-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(67, 56, 202, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(67, 56, 202, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.surface-dark-panel {
+  background-color: var(--color-deep-navy);
+  border: 1px solid rgba(183, 195, 217, 0.14);
+  box-shadow: 0 20px 50px -18px rgba(5, 8, 18, 0.75);
+}
+
+.surface-slate-panel {
+  background-color: var(--color-digital-slate);
+  border: 1px solid rgba(183, 195, 217, 0.16);
+}
+
+.surface-light-panel {
+  background-color: var(--color-pure-white);
+  border: 1px solid var(--color-interface-border);
+  box-shadow: 0 18px 40px -22px rgba(17, 24, 39, 0.14);
+}
+
+.mockup-frame-dark {
+  background: linear-gradient(180deg, #121b31 0%, #0b1121 100%);
+  border: 1px solid rgba(167, 139, 250, 0.22);
+  box-shadow:
+    0 24px 60px -20px rgba(5, 8, 18, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.mockup-frame-light {
+  background: var(--color-pure-white);
+  border: 1px solid var(--color-interface-border);
+  box-shadow:
+    0 22px 48px -20px rgba(17, 24, 39, 0.14),
+    0 2px 6px rgba(17, 24, 39, 0.04);
+}
+
+.tech-gradient-accent {
+  background: var(--tech-gradient);
+}
+
+.tech-gradient-text {
+  background: var(--tech-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
